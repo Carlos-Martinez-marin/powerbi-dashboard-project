@@ -1,0 +1,6 @@
+// Crear cada medida por separado en la tabla Eventos.
+Total eventos = COUNTROWS(Eventos)
+
+Fallos = CALCULATE([Total eventos], Eventos[resultado] = "fallo")
+
+Tasa de fallos = DIVIDE([Fallos], [Total eventos])
