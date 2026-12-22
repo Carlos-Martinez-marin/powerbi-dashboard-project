@@ -1,22 +1,16 @@
 ![Panel de seguridad en Power BI](cabecera.svg)
 
-# Panel de seguridad en Power BI
+# Panel de accesos en Power BI
 
-Ejercicio de visualización con 20 eventos sintéticos de acceso. Incluye datos, una consulta de Power Query y medidas DAX.
+Diseño de un panel para explorar fallos de acceso por fecha. Incluye 20 eventos sintéticos, la transformación de Power Query y tres medidas DAX.
 
-![Vista de los datos sintéticos](vista.svg)
+![Vista estática basada en los datos incluidos](vista.svg)
 
-La vista es una representación estática de los datos incluidos. No es una captura de Power BI.
+La vista es una representación estática de los datos. No es una captura de Power BI Desktop.
 
-## Preparar el panel
+## Qué permite analizar
 
-1. Abre Power BI Desktop y crea una consulta en blanco.
-2. Pega [importar.pq](importar.pq) en el editor avanzado y sustituye la ruta por la de [eventos.csv](eventos.csv).
-3. Nombra la tabla `Eventos` y carga los datos.
-4. Crea por separado las medidas de [medidas.dax](medidas.dax). Formatea la tasa como porcentaje.
-5. Añade tarjetas para total y fallos y un gráfico por `fecha` con ambas medidas.
-
-## Comprobar los datos
+El conjunto contiene 12 fallos de 20 eventos. La tasa de fallos es del 60 %. El desglose temporal permite comparar volumen y fallos antes de revisar cuentas concretas.
 
 | Fecha UTC | Eventos | Fallos |
 |---|---:|---:|
@@ -25,4 +19,12 @@ La vista es una representación estática de los datos incluidos. No es una capt
 | 07/01/2026 | 4 | 3 |
 | Total | 20 | 12 |
 
-El panel se describe mediante sus fuentes y pasos de construcción. No se incluye un archivo PBIX ni se ha verificado aquí la ejecución en Power BI Desktop. El ejercicio se preparó con asistencia de IA.
+## Construcción
+
+1. Crea una consulta en blanco en Power BI Desktop y pega [importar.pq](importar.pq) en el editor avanzado.
+2. Sustituye la ruta por la de [eventos.csv](eventos.csv). La consulta tipa columnas, normaliza la fecha a UTC y añade el día.
+3. Nombra la tabla Eventos y crea por separado las medidas de [medidas.dax](medidas.dax).
+4. Añade tarjetas de total, fallos y tasa, junto a un gráfico por fecha.
+
+El repositorio contiene las fuentes y las instrucciones. No incluye un PBIX ni una ejecución verificada en Power BI Desktop. El ejercicio se preparó con asistencia de IA.
+
