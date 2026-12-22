@@ -26,5 +26,5 @@ El conjunto contiene 12 fallos de 20 eventos. La tasa de fallos es del 60 %. El 
 3. Nombra la tabla Eventos y crea por separado las medidas de [medidas.dax](medidas.dax).
 4. Añade tarjetas de total, fallos y tasa, junto a un gráfico por fecha.
 
-El repositorio contiene las fuentes y las instrucciones. No incluye un PBIX ni una ejecución verificada en Power BI Desktop. El ejercicio se preparó con asistencia de IA.
+El repositorio contiene las fuentes y las instrucciones. No incluye un PBIX ni una ejecución verificada en Power BI Desktop. El proyecto se preparó con asistencia de IA.
 
